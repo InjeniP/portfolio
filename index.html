@@ -1,56 +1,287 @@
-
+<!DOCTYPE html>
 <html lang="en">
-    <head>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Penninah Injeni | Portfolio</title>
+  <meta name="description" content="Portfolio of Penninah Injeni, frontend developer and designer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Outfit:wght@300..800&family=Caveat:wght@400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress"></div>
 
-         <meta charset="UTF-8" />
-         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-         <link rel="stylesheet" href="styles.css"> 
-           
-    </head>
-    <body>
-          <header>
-        <nav>
-            <div class="nav-links">
-                <a href="index.html">Home</a>
-              <a href="about me.html">About</a>
-              <a href="my skills.html">Skills</a>
-              <a href="contact me.html">Contact</a>
-            </div>
-            <div class="nav-links">
-                <a href="https://www.linkedin.com/in/penninah-injeni-37797a2a8/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BUdbPDjeiRGunXYDNAwqh%2Bg%3D%3D">
-                    <i class="fa-brands fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/InjeniP">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-                 <button id="theme-toggle">Dark mode</button>
-            </div>
-           
-        </nav>
-    </header>
-    
-        <main>
-            <section class="intro">
-            <h1>PENNINAH INJENI</h1>
-            <P>"Front-end developer aiming to change your perspective"</P>
-            
-            </section>
-            <section class="about">
-                <div class="profile-pic">
-                <img src="2.0.jpg" alt="MY PHOTO" width="200">
-                </div>
-                <div class="me">
-                <p>My name is Penninah Injeni , a 20 year old lady majoring in IT.
-                    My goal is to ensure your Front-end design aligns with your expectation and still stands out to you users.
-                </p>
-                </div>
-            </section>
-        </main>
-        <footer>
-             <p>&copy; 2025 Penninah Injeni. All rights reserved.</p>
-        </footer>
-        <script src="script.js" defer></script>
-    </body>
+  <!-- ===== Nav ===== -->
+  <header class="topbar" id="topbar">
+    <a class="brand brand--top" href="#top">
+      <span class="brand-name">Portfolio<span class="brand-dot">.</span></span>
+    </a>
+    <nav class="topnav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">◐</button>
+      <button class="icon-btn icon-btn--menu" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
 
+  <div class="scrim" id="scrim"></div>
+
+  <!-- ===== Hero ===== -->
+  <main class="main" id="main">
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <span class="kicker hand">hello, i'm</span>
+        <h1 class="hero-greeting">Penninah <em>Injeni</em></h1>
+        <p class="hero-sub">
+          Front-end developer &amp; designer creating thoughtful, playful digital experiences:
+          from fashion discovery platforms to creative tools for everyday life.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn--primary" href="#projects">View my work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3+</strong><span>years learning</span></li>
+          <li><strong>∞</strong><span>curiosity</span></li>
+        </ul>
+      </div>
+
+      <figure class="polaroid hero-polaroid">
+        <img src="assets/portrait.jpg" alt="Portrait of Penninah Injeni" id="portraitImg" />
+        <figcaption class="hand">that's me!</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="section" id="about">
+      <div class="section-head">
+        <span class="kicker hand">a little about me</span>
+        <h2>Design-minded frontend dev</h2>
+      </div>
+      <div class="about-grid">
+        <div class="card card--paper about-card">
+          <p>
+            I'm Penninah, a front-end developer and creative thinker who loves bringing ideas to life through code and design.
+          </p>
+          <p>
+            I care about more than just making things work; I care about how they look, feel and connect with the people using them. I'm drawn to thoughtful design, expressive visuals and digital experiences that feel intuitive, engaging and a little different.
+          </p>
+          <p>
+            Currently, I'm building <strong>FitYangu</strong>, a fashion discovery and digital wardrobe platform, and <strong>Skate Journal</strong>, a personal space for tracking skate sessions, tricks and progress. Both projects allow me to explore the intersection of creativity, technology and everyday experiences.
+          </p>
+          <p class="muted">
+            When I'm not coding, you'll probably find me skating, sketching, exploring new ideas or overthinking the perfect shade of pink.
+          </p>
+        </div>
+        <div class="card about-facts">
+          <h3>Quick facts</h3>
+          <ul class="fact-list">
+            <li><span>Based in</span><strong>Kenya</strong></li>
+            <li><span>Focus</span><strong>Front-end &amp; product design</strong></li>
+            <li><span>Currently</span><strong>Building FitYangu</strong></li>
+            <li><span>Learning</span><strong>Motion &amp; 3D</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="section" id="skills">
+      <div class="section-head">
+        <span class="kicker hand">things i use</span>
+        <h2>Skills &amp; tools</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>Frontend</h3>
+          <div class="skill"><span>HTML &amp; CSS</span><div class="bar"><i style="--w:95%"></i></div></div>
+          <div class="skill"><span>JavaScript</span><div class="bar"><i style="--w:88%"></i></div></div>
+          <div class="skill"><span>Responsive Design</span><div class="bar"><i style="--w:92%"></i></div></div>
+          <div class="skill"><span>Animation</span><div class="bar"><i style="--w:78%"></i></div></div>
+        </div>
+        <div class="card skill-group">
+          <h3>Design</h3>
+          <div class="skill"><span>UI / UX</span><div class="bar"><i style="--w:92%"></i></div></div>
+          <div class="skill"><span>Visual Design</span><div class="bar"><i style="--w:90%"></i></div></div>
+          <div class="skill"><span>Design Systems</span><div class="bar"><i style="--w:84%"></i></div></div>
+        </div>
+        <div class="card skill-group">
+          <h3>Workflow</h3>
+          <div class="skill"><span>Git &amp; GitHub</span><div class="bar"><i style="--w:88%"></i></div></div>
+          <div class="skill"><span>VS Code</span><div class="bar"><i style="--w:92%"></i></div></div>
+          <div class="skill"><span>Chrome DevTools</span><div class="bar"><i style="--w:85%"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects">
+      <div class="section-head">
+        <span class="kicker hand">selected work</span>
+        <h2>Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <article class="card project-card">
+          <a class="project-shot" href="https://github.com/" target="_blank" rel="noopener" aria-label="FitYangu on GitHub">
+            <img src="assets/fityangu.png" alt="FitYangu app screenshot" loading="lazy" />
+          </a>
+          <div class="project-body">
+            <span class="chip chip--accent">Live project</span>
+            <h3>FitYangu</h3>
+            <p class="project-desc">A fashion discovery and digital wardrobe platform for finding pieces you'll actually wear and love.</p>
+            <p class="project-meta"><strong>The problem:</strong> helps users discover outfits and manage their wardrobe digitally, solving the "nothing to wear" problem.</p>
+            <div class="project-tech">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+            </div>
+            <p class="project-meta"><strong>My role:</strong> designed and built the front end.</p>
+            <div class="project-links">
+              <a class="btn btn--sm" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <a class="project-shot" href="https://github.com/InjeniP/skate" target="_blank" rel="noopener" aria-label="Skate Journal on GitHub">
+            <img src="assets/skate-journal.png" alt="Skate Journal app screenshot" loading="lazy" />
+          </a>
+          <div class="project-body">
+            <span class="chip">Side project</span>
+            <h3>Skate Journal</h3>
+            <p class="project-desc">A personal space for tracking skate sessions, tricks and progress.</p>
+            <p class="project-meta"><strong>The problem:</strong> gives skaters one cozy place to log sessions, tricks, spots and progress.</p>
+            <div class="project-tech">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+            </div>
+            <p class="project-meta"><strong>My role:</strong> designed and built the entire site.</p>
+            <div class="project-links">
+              <a class="btn btn--sm" href="https://github.com/InjeniP/skate" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <a class="project-shot" href="https://github.com/" target="_blank" rel="noopener" aria-label="Skate Project on GitHub">
+            <img src="assets/skate-wip.png" alt="Skate project work in progress screenshot" loading="lazy" />
+          </a>
+          <div class="project-body">
+            <span class="chip">In progress</span>
+            <h3>Skate Project</h3>
+            <p class="project-desc">A second skate companion app, still in progress. Experimenting with new features and interactions.</p>
+            <p class="project-meta"><strong>The problem:</strong> exploring fresh ideas for tracking skate progress beyond the journal.</p>
+            <div class="project-tech">
+              <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+            </div>
+            <p class="project-meta"><strong>My role:</strong> design and front-end development.</p>
+            <div class="project-links">
+              <a class="btn btn--sm" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <a class="project-shot" href="https://github.com/ninaahhh/Royalty-024" target="_blank" rel="noopener" aria-label="Royalty on GitHub">
+            <img src="assets/royalty.png" alt="Royalty website screenshot" loading="lazy" />
+          </a>
+          <div class="project-body">
+            <span class="chip">Web design</span>
+            <h3>Royalty</h3>
+            <p class="project-desc">A graphic design website showcasing bold visuals and editorial layouts.</p>
+            <p class="project-meta"><strong>The problem:</strong> a striking space to present graphic design work online.</p>
+            <div class="project-tech">
+              <span class="chip">HTML</span><span class="chip">SCSS</span><span class="chip">JavaScript</span>
+            </div>
+            <p class="project-meta"><strong>My role:</strong> designed and built the site.</p>
+            <div class="project-links">
+              <a class="btn btn--sm" href="https://github.com/ninaahhh/Royalty-024" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section class="section" id="experience">
+      <div class="section-head">
+        <span class="kicker hand">the journey</span>
+        <h2>Experience</h2>
+      </div>
+      <div class="card timeline">
+        <div class="milestone">
+          <span class="milestone-date">2025 → now</span>
+          <div class="milestone-body">
+            <h3 class="milestone-title">Frontend Developer · Several projects</h3>
+            <p class="milestone-note">Designing and building web projects including FitYangu, skate apps, and design experiments.</p>
+          </div>
+        </div>
+        <div class="milestone">
+          <span class="milestone-date">2025</span>
+          <div class="milestone-body">
+            <h3 class="milestone-title">Attachment Trainee · SGS Kenya Limited</h3>
+            <ul class="milestone-list">
+              <li>Supported customer enquiries through telephone and email communication.</li>
+              <li>Assisted with import/export and Certificate of Conformity enquiries.</li>
+              <li>Developed professional communication, problem-solving and customer service skills.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="milestone">
+          <span class="milestone-date">2025</span>
+          <div class="milestone-body">
+            <h3 class="milestone-title">First project</h3>
+            <p class="milestone-note">Shipped my first web project and got hooked on frontend development.</p>
+          </div>
+        </div>
+        <div class="milestone">
+          <span class="milestone-date">2023 → 2025</span>
+          <div class="milestone-body">
+            <h3 class="milestone-title">Self-taught &amp; school</h3>
+            <p class="milestone-note">Learned frontend development through coursework and self-study.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section section--contact" id="contact">
+      <div class="section-head">
+        <span class="kicker hand">let's talk</span>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="card contact-card">
+        <p class="contact-lede">
+          Have a project in mind, a collab, or just want to talk skate spots?
+          My inbox is open.
+        </p>
+        <div class="contact-cta">
+          <a class="btn btn--accent btn--lg" href="mailto:penninahinjeni@gmail.com">✉ Email me</a>
+          <a class="btn btn--lg" href="tel:+254799482988">📞 Call me</a>
+          <a class="btn btn--lg" href="https://github.com/InjeniP" target="_blank" rel="noopener">GitHub · InjeniP</a>
+          <a class="btn btn--lg" href="https://github.com/ninaahhh" target="_blank" rel="noopener">GitHub · ninaahhh</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Penninah Injeni</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
 </html>
