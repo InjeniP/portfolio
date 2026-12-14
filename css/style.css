@@ -262,7 +262,7 @@ button { font-family: inherit; cursor: pointer; }
   border-left: 1px dashed rgba(255,255,255,.5); border-right: 1px dashed rgba(255,255,255,.5);
 }
 
-/* ===== Hero ===== */
+/* Hero  */
 .hero {
   display: grid;
   grid-template-columns: 1.15fr .85fr;
@@ -288,7 +288,7 @@ button { font-family: inherit; cursor: pointer; }
 
 .hero-polaroid { max-width: 340px; margin: 0 auto; width: 100%; }
 
-/* ===== About ===== */
+/*  About   */
 .about-grid {
   display: grid; grid-template-columns: 1.4fr 1fr; gap: 1.2rem;
 }
@@ -304,7 +304,7 @@ button { font-family: inherit; cursor: pointer; }
 .fact-list span { color: var(--text-faint); }
 .fact-list strong { font-weight: 600; text-align: right; }
 
-/* ===== Skills ===== */
+/* Skills  */
 .skills-grid {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem;
 }
@@ -329,7 +329,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 .skills-grid.in-view .bar i { width: var(--w); }
 
-/* ===== Projects ===== */
+/* Projects */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -365,7 +365,7 @@ button { font-family: inherit; cursor: pointer; }
 .project-tech .chip { font-size: .68rem; padding: .2rem .55rem; }
 .project-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .5rem; }
 
-/* ===== Experience ===== */
+/* Experience */
 .timeline { padding: 1.2rem 1.5rem; }
 .milestone {
   display: flex; gap: 1.2rem; padding: 1rem 0;
@@ -386,7 +386,7 @@ button { font-family: inherit; cursor: pointer; }
 .milestone-list li { margin-bottom: .3rem; }
 .milestone-list li::marker { color: var(--accent); }
 
-/* ===== Contact ===== */
+/* Contact  */
 .section--contact { margin-bottom: 0; }
 .contact-card { text-align: center; padding: 2.5rem 1.5rem; }
 .contact-lede { max-width: 48ch; margin: 0 auto 1.6rem; color: var(--text-soft); font-size: 1.05rem; }
@@ -396,7 +396,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 
 
-/* ===== Footer ===== */
+/* Footer  */
 .footer {
   border-top: 1px solid var(--border);
   padding: 2rem clamp(1rem, 4vw, 2.5rem);
@@ -405,7 +405,7 @@ button { font-family: inherit; cursor: pointer; }
 }
 .footer p { margin: 0; }
 
-/* ===== Reveal animations ===== */
+/* Reveal animation  */
 .reveal {
   opacity: 0;
   translate: 0 22px;
@@ -430,7 +430,7 @@ button { font-family: inherit; cursor: pointer; }
 .hero-text > *:nth-child(5) { animation-delay: .32s; }
 .hero-polaroid { animation-delay: .2s; }
 
-/* ===== Responsive ===== */
+/*  Responsive*/
 @media (max-width: 900px) {
   .hero { grid-template-columns: 1fr; gap: 2.5rem; min-height: auto; text-align: center; }
   .hero-sub { margin-left: auto; margin-right: auto; }
